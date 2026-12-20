@@ -1,0 +1,188 @@
+﻿@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+/*
+ * Maps CSS variables generated from src/theme/tokens.ts to Tailwind utilities.
+ * Only NAMES live here; all VALUES live in tokens.ts.
+ */
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-surface-alt: var(--c-surface-alt);
+  --color-border: var(--c-border);
+  --color-fg: var(--c-text);
+  --color-muted: var(--c-text-muted);
+  --color-primary: var(--c-primary);
+  --color-primary-hover: var(--c-primary-hover);
+  --color-primary-fg: var(--c-primary-fg);
+  --color-primary-soft: var(--c-primary-soft);
+  --color-accent: var(--c-accent);
+  --color-accent-fg: var(--c-accent-fg);
+  --color-danger: var(--c-danger);
+  --color-danger-soft: var(--c-danger-soft);
+  --color-warning: var(--c-warning);
+  --color-warning-soft: var(--c-warning-soft);
+  --color-success: var(--c-success);
+  --color-success-soft: var(--c-success-soft);
+  --color-info: var(--c-info);
+  --color-info-soft: var(--c-info-soft);
+  --color-overlay: var(--c-overlay);
+  --color-waste-plastic: var(--c-waste-plastic);
+  --color-waste-glass: var(--c-waste-glass);
+  --color-waste-paper: var(--c-waste-paper);
+  --color-waste-metal: var(--c-waste-metal);
+  --color-waste-organic: var(--c-waste-organic);
+  --color-waste-hazardous: var(--c-waste-hazardous);
+  --color-waste-textile: var(--c-waste-textile);
+  --color-waste-mixed: var(--c-waste-mixed);
+  --color-status-open: var(--c-status-open);
+  --color-status-scheduled: var(--c-status-scheduled);
+  --color-status-cleaned: var(--c-status-cleaned);
+
+  --radius-sm: var(--r-sm);
+  --radius-md: var(--r-md);
+  --radius-lg: var(--r-lg);
+  --radius-full: var(--r-full);
+  --shadow-sm: var(--sh-sm);
+  --shadow-md: var(--sh-md);
+  --shadow-lg: var(--sh-lg);
+  --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --container-app: var(--layout-max);
+  --spacing-nav: var(--nav-h);
+  --spacing-touch: var(--touch);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--c-bg);
+  color: var(--c-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color var(--motion-base),
+    color var(--motion-base);
+}
+
+.leaflet-container {
+  font-family: inherit;
+  background: var(--c-surface-alt);
+}
+
+.leaflet-control-attribution {
+  font-size: 10px !important;
+  opacity: 0.65;
+  background: transparent !important;
+}
+
+@keyframes sweepr-pop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-pop {
+  animation: sweepr-pop var(--motion-base) ease-out both;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.leaflet-container {
+  z-index: 0;
+}
+.pb-nav-safe {
+  padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom));
+}
+
+.city-report {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 18mm;
+  }
+  html, body, .app-shell, .app-frame, main {
+    display: block !important;
+    width: auto !important;
+    max-width: none !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: white !important;
+    color: #17251e !important;
+  }
+  .app-shell > :not(.app-frame), .impact-screen, .app-frame > nav {
+    display: none !important;
+  }
+  .city-report {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.45;
+    color: #17251e;
+  }
+  .city-report header {
+    border-bottom: 3px solid #23734a;
+    padding-bottom: 12pt;
+    margin-bottom: 16pt;
+  }
+  .city-report h1 {
+    font-size: 25pt;
+    font-weight: 700;
+    color: #175739;
+    margin: 5pt 0;
+  }
+  .city-report h2 {
+    font-size: 15pt;
+    font-weight: 700;
+    color: #175739;
+    margin: 0 0 6pt;
+  }
+  .city-report section {
+    margin: 0 0 15pt;
+    break-inside: avoid;
+  }
+  .report-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6pt;
+    margin-top: 9pt;
+  }
+  .report-metrics div {
+    border: 1px solid #b5c9bd;
+    padding: 7pt;
+  }
+  .report-metrics strong, .report-metrics span, .city-report small {
+    display: block;
+  }
+  .report-metrics strong { font-size: 14pt; }
+  .report-metrics span, .city-report small, .city-report footer { font-size: 8pt; }
+  .city-report table { width: 100%; border-collapse: collapse; margin-bottom: 5pt; }
+  .city-report th, .city-report td {
+    text-align: left;
+    border-bottom: 1px solid #d4ded7;
+    padding: 5pt;
+  }
+  .city-report footer { border-top: 1px solid #b5c9bd; padding-top: 6pt; }
+}
+

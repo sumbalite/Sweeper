@@ -1,0 +1,350 @@
+{
+  "spots": {
+    "s1": {
+      "data": {
+        "isWaste": true,
+        "wasteTypes": [
+          "plastic",
+          "glass",
+          "metal"
+        ],
+        "severity": "medium",
+        "estKg": 15,
+        "neededItems": [
+          "gloves",
+          "bags",
+          "grabber",
+          "sorting_bins"
+        ],
+        "disposal": [
+          {
+            "type": "plastic",
+            "bin": "blue"
+          },
+          {
+            "type": "glass",
+            "bin": "green"
+          },
+          {
+            "type": "metal",
+            "bin": "blue"
+          }
+        ],
+        "note": "A collection of plastic bottles, glass, and metal cans is scattered among the rocks along the shoreline."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    },
+    "s2": {
+      "data": {
+        "isWaste": true,
+        "wasteTypes": [
+          "paper",
+          "plastic"
+        ],
+        "severity": "low",
+        "estKg": 0.5,
+        "neededItems": [
+          "gloves",
+          "bags",
+          "grabber"
+        ],
+        "disposal": [
+          {
+            "type": "paper",
+            "bin": "yellow"
+          },
+          {
+            "type": "plastic",
+            "bin": "blue"
+          }
+        ],
+        "note": "Scattered food packaging and disposable cups are left on the grassy hill."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    },
+    "s3": {
+      "data": {
+        "isWaste": true,
+        "wasteTypes": [
+          "plastic"
+        ],
+        "severity": "low",
+        "estKg": 0.5,
+        "neededItems": [
+          "gloves",
+          "bags",
+          "grabber"
+        ],
+        "disposal": [
+          {
+            "type": "plastic",
+            "bin": "blue"
+          }
+        ],
+        "note": "A few scattered plastic bottles and wrappers are visible along the forest trail."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    },
+    "s4": {
+      "data": {
+        "isWaste": true,
+        "wasteTypes": [
+          "plastic",
+          "paper",
+          "mixed"
+        ],
+        "severity": "medium",
+        "estKg": 3.5,
+        "neededItems": [
+          "gloves",
+          "bags",
+          "grabber",
+          "sorting_bins"
+        ],
+        "disposal": [
+          {
+            "type": "plastic",
+            "bin": "blue"
+          },
+          {
+            "type": "paper",
+            "bin": "yellow"
+          },
+          {
+            "type": "mixed",
+            "bin": "gray"
+          }
+        ],
+        "note": "Scattered food packaging, cups, and plastic litter are visible on the park grass."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    },
+    "s5": {
+      "data": {
+        "isWaste": true,
+        "wasteTypes": [
+          "plastic",
+          "mixed"
+        ],
+        "severity": "high",
+        "estKg": 25,
+        "neededItems": [
+          "gloves",
+          "bags",
+          "grabber",
+          "sorting_bins",
+          "water"
+        ],
+        "disposal": [
+          {
+            "type": "plastic",
+            "bin": "blue"
+          },
+          {
+            "type": "mixed",
+            "bin": "gray"
+          }
+        ],
+        "note": "A large accumulation of plastic bottles and debris scattered along the shoreline near a bridge."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    },
+    "s6": {
+      "data": {
+        "isWaste": true,
+        "wasteTypes": [
+          "paper",
+          "metal",
+          "hazardous",
+          "mixed"
+        ],
+        "severity": "medium",
+        "estKg": 45,
+        "neededItems": [
+          "gloves",
+          "bags",
+          "sorting_bins",
+          "broom",
+          "sanitizer"
+        ],
+        "disposal": [
+          {
+            "type": "paper",
+            "bin": "yellow"
+          },
+          {
+            "type": "metal",
+            "bin": "blue"
+          },
+          {
+            "type": "hazardous",
+            "bin": "red"
+          },
+          {
+            "type": "mixed",
+            "bin": "gray"
+          }
+        ],
+        "note": "A pile of discarded cardboard boxes, metal cans, and paint containers is dumped in an alleyway."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    },
+    "s7": {
+      "data": {
+        "isWaste": true,
+        "wasteTypes": [
+          "plastic",
+          "paper",
+          "textile",
+          "mixed"
+        ],
+        "severity": "medium",
+        "estKg": 15,
+        "neededItems": [
+          "gloves",
+          "bags",
+          "grabber"
+        ],
+        "disposal": [
+          {
+            "type": "plastic",
+            "bin": "blue"
+          },
+          {
+            "type": "paper",
+            "bin": "yellow"
+          },
+          {
+            "type": "textile",
+            "bin": "gray"
+          },
+          {
+            "type": "mixed",
+            "bin": "gray"
+          }
+        ],
+        "note": "Scattered trash, clothing items, and filled garbage bags lie along the paved walkway near the marina."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    },
+    "s8": {
+      "data": {
+        "isWaste": true,
+        "wasteTypes": [
+          "plastic",
+          "mixed"
+        ],
+        "severity": "high",
+        "estKg": 120,
+        "neededItems": [
+          "gloves",
+          "bags",
+          "grabber",
+          "sorting_bins",
+          "wheelbarrow",
+          "boots",
+          "vest"
+        ],
+        "disposal": [
+          {
+            "type": "plastic",
+            "bin": "blue"
+          },
+          {
+            "type": "mixed",
+            "bin": "gray"
+          }
+        ],
+        "note": "A large accumulation of plastic waste and trash bags littered along a riverbank near a bridge."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    },
+    "s9": {
+      "data": {
+        "isWaste": true,
+        "wasteTypes": [
+          "glass",
+          "metal"
+        ],
+        "severity": "medium",
+        "estKg": 5,
+        "neededItems": [
+          "gloves",
+          "bags",
+          "grabber",
+          "sorting_bins"
+        ],
+        "disposal": [
+          {
+            "type": "glass",
+            "bin": "green"
+          },
+          {
+            "type": "metal",
+            "bin": "blue"
+          }
+        ],
+        "note": "Scattered glass bottles and metal cans are littered across the paved plaza in front of the large government building."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    }
+  },
+  "cleanups": {
+    "s4": {
+      "data": {
+        "cleaned": true,
+        "confidence": 1,
+        "collectedKg": 1.3,
+        "breakdown": {
+          "plastic": 0.5,
+          "paper": 0.8
+        },
+        "recyclableRatio": 1,
+        "note": "The park area has been thoroughly cleared of all scattered trash and paper waste."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    },
+    "s7": {
+      "data": {
+        "cleaned": true,
+        "confidence": 0.99,
+        "collectedKg": 15,
+        "breakdown": {
+          "plastic": 3,
+          "paper": 1,
+          "textile": 10,
+          "mixed": 1
+        },
+        "recyclableRatio": 0.9333333333333333,
+        "note": "The pathway and grassy area have been thoroughly cleared of all litter and bagged waste."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    },
+    "s9": {
+      "data": {
+        "cleaned": true,
+        "confidence": 1,
+        "collectedKg": 3.5,
+        "breakdown": {
+          "glass": 3,
+          "metal": 0.5
+        },
+        "recyclableRatio": 1,
+        "note": "All scattered bottles and cans on the plaza have been completely cleared."
+      },
+      "source": "ai",
+      "provider": "gemini"
+    }
+  }
+}

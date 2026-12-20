@@ -1,0 +1,379 @@
+{
+  "app": {
+    "tagline": "Birlikte temizleyelim",
+    "description": "Atık noktalarını bildir, topluluk temizlikleri düzenle ve gerçek etkiyi yapay zekayla ölç.",
+    "footer": "{name} · Arbiter Hacks V1 için geliştirildi"
+  },
+  "nav": {
+    "label": "Ana gezinme",
+    "map": "Harita",
+    "events": "Etkinlikler",
+    "report": "Bildir",
+    "impact": "Etki",
+    "profile": "Profil"
+  },
+  "common": {
+    "back": "Geri",
+    "backToMap": "Haritaya dön",
+    "guest": "Gönüllü",
+    "you": "Sen"
+  },
+  "units": {
+    "kg": "{value, number} kg"
+  },
+  "waste": {
+    "plastic": "Plastik",
+    "glass": "Cam",
+    "paper": "Kağıt",
+    "metal": "Metal",
+    "organic": "Organik",
+    "hazardous": "Tehlikeli",
+    "textile": "Tekstil",
+    "mixed": "Karışık"
+  },
+  "status": {
+    "open": "Temizlik gerekli",
+    "scheduled": "Temizlik planlandı",
+    "cleaned": "Temizlendi"
+  },
+  "severity": {
+    "low": "Hafif",
+    "medium": "Orta",
+    "high": "Yoğun"
+  },
+  "map": {
+    "summary": "{total} noktadan {open} tanesi yardım bekliyor",
+    "searchPlaceholder": "Nokta veya şehir ara...",
+    "clearSearch": "Aramayı temizle",
+    "guide": "Harita rehberi ve ikonlar",
+    "noResults": "Eşleşen nokta yok",
+    "filterAll": "Hepsi",
+    "locate": "Konumumu göster",
+    "myLocation": "Konumum",
+    "viewSpot": "Noktayı gör"
+  },
+  "spot": {
+    "notFound": "Bu nokta bulunamadı",
+    "reportedBy": "{name} bildirdi, {when}",
+    "estWeight": "Tahmini ağırlık",
+    "severity": "Yoğunluk",
+    "recurrenceNote": "{count, plural, one {Bu nokta temizlikten sonra bir kez yeniden kirlendi.} other {Bu nokta temizliklerden sonra # kez yeniden kirlendi.}}",
+    "events": "Temizlik etkinlikleri",
+    "noEvents": "Henüz etkinlik yok. İlk düzenleyen sen ol!",
+    "organize": "Temizlik düzenle",
+    "dirtyAgain": "Yeniden kirlenmiş",
+    "reopenTitle": "Fotoğrafla doğrula",
+    "reopenHint": "Güncel çöp fotoğrafı çek veya yapıştır. Yapay zeka doğruladıktan sonra nokta yeniden açılır.",
+    "reopenVerified": "Doğrulandı ve yeniden açıldı! +{points} puan",
+    "cancel": "İptal",
+    "openInMaps": "Google Haritalar'da aç"
+  },
+  "disposal": {
+    "title": "Nereye atılır?",
+    "bin": {
+      "blue": "Mavi kutu",
+      "green": "Yeşil kutu",
+      "yellow": "Sarı kutu",
+      "gray": "Gri kutu",
+      "brown": "Genel atık veya kompost",
+      "red": "Tehlikeli atık noktası"
+    }
+  },
+  "events": {
+    "title": "Temizlik etkinlikleri",
+    "subtitle": "Komşularınla katıl, birlikte temizleyin",
+    "tab": {
+      "upcoming": "Yaklaşan",
+      "done": "Tamamlanan"
+    },
+    "empty": "Burada henüz bir şey yok",
+    "emptyHint": "Haritadan bir nokta seç ve temizlik düzenle.",
+    "joined": "Katıldın",
+    "happeningNow": "Şu anda gerçekleşiyor",
+    "going": "{max} kişiden {count} katılıyor",
+    "notFound": "Bu etkinlik bulunamadı",
+    "organizedBy": "Düzenleyen: {name}",
+    "viewSpot": "Nokta detaylarını gör",
+    "bring": "Neler getirmeli",
+    "participants": "Gönüllüler",
+    "full": "Etkinlik dolu",
+    "join": "Bu temizliğe katıl",
+    "leave": "Etkinlikten ayrıl",
+    "checkedIn": "Giriş yaptı",
+    "checkedInCount": "{count, plural, one {# gönüllü giriş yaptı} other {# gönüllü giriş yaptı}}",
+    "noOpenSpots": "Şu an temizlik bekleyen nokta yok",
+    "checkin": {
+      "button": "Buradayım, giriş yap",
+      "done": "Giriş yaptın. Temizlik zamanı!",
+      "noGps": "Konumuna ulaşamadık. Lütfen konum iznini aç.",
+      "tooFar": "{distance} m uzaktasın. Giriş için noktaya {radius} m yaklaşmalısın.",
+      "outsideWindow": "Giriş sadece etkinlik saatinden en fazla 1 saat önce veya 1 saat sonra yapılabilir.",
+      "windowHint": "Giriş etkinlikten 1 saat önce açılır (veya aşağıdan demo girişi kullan).",
+      "demo": "Demo girişini kullan (GPS ve saati atla)"
+    },
+    "edit": {
+      "button": "Etkinliği düzenle",
+      "title": "Etkinlik detaylarını düzenle",
+      "save": "Değişiklikleri kaydet",
+      "saved": "Etkinlik güncellendi ve gönüllülere bildirildi",
+      "cancelEvent": "Etkinliği iptal et",
+      "cancelConfirm": "Bu temizlik etkinliği iptal edilsin mi? Nokta haritada tekrar açılacak.",
+      "cancelled": "Etkinlik iptal edildi",
+      "notifyHint": "Yapılan değişiklikler gönüllü notlarına otomatik olarak yazılır.",
+      "changeNotice": "Etkinlik detayları güncellendi: {fields}."
+    },
+    "new": {
+      "title": "Temizlik düzenle",
+      "subtitle": "Nokta ve zaman seç, insanları davet et",
+      "spot": "Nokta",
+      "chooseSpot": "Bir nokta seç",
+      "when": "Tarih ve saat",
+      "description": "Açıklama",
+      "descriptionPlaceholder": "Buluşma noktası, ipuçları, gönüllülerin bilmesi gerekenler",
+      "items": "Neler getirmeli",
+      "itemsHint": "Bu noktadaki atığa göre önerildi",
+      "max": "En fazla gönüllü",
+      "submit": "Etkinliği oluştur"
+    },
+    "create": "Yeni etkinlik",
+    "share": "Paylaş",
+    "addToCalendar": "Takvime ekle",
+    "linkCopied": "Link kopyalandı",
+    "shareText": "{title} noktasında {when} tarihinde temizliğe katıl!",
+    "qrTitle": "Etkinlik QR kodu",
+    "qrHint": "Bu temizliği açıp katılmak için telefon kamerasıyla okut.",
+    "qrClose": "Kapat",
+    "chat": {
+      "title": "Gönüllü notları",
+      "empty": "Henüz not yok. Ne getireceğini veya nerede buluşulacağını yaz!",
+      "placeholder": "örn. 20 çöp torbası getiriyorum...",
+      "send": "Notu gönder"
+    }
+  },
+  "items": {
+    "gloves": "Eldiven",
+    "bags": "Çöp torbası",
+    "grabber": "Çöp maşası",
+    "sorting_bins": "Ayrıştırma kutuları",
+    "broom": "Süpürge ve faraş",
+    "rake": "Tırmık",
+    "wheelbarrow": "El arabası",
+    "water": "İçme suyu",
+    "sanitizer": "El dezenfektanı",
+    "first_aid": "İlk yardım çantası",
+    "vest": "Reflektörlü yelek",
+    "sunscreen": "Güneş kremi ve şapka"
+  },
+  "report": {
+    "title": "Atık bildir",
+    "subtitle": "Fotoğraf çek, analizi yapay zeka yapsın",
+    "takePhoto": "Fotoğraf çek veya seç",
+    "takePhotoHint": "Atığı net göster. Türünü, miktarını ve nasıl atılacağını bulacağız.",
+    "pastePhoto": "Panodan fotoğraf yapıştır (Ctrl+V)",
+    "pasteEmpty": "Panoda fotoğraf bulunamadı. Önce bir görsel kopyala veya Ctrl+V yap.",
+    "notWaste": "Bu fotoğrafta atık göremedik. Başka bir tane dene.",
+    "aiQuota": "Yapay zeka kotası şu an dolu, cevap veremiyor. Lütfen biraz sonra tekrar dene.",
+    "aiUnavailable": "Yapay zeka şu an cevap veremiyor. Lütfen kısa süre sonra tekrar dene.",
+    "analyzeFailed": "Analiz başarısız oldu. Lütfen tekrar dene.",
+    "analyzing": "Fotoğraf analiz ediliyor...",
+    "aiResult": "Yapay zeka analizi",
+    "fallbackNote": "Yapay zeka şu an kullanılamıyor, bu değerler kaba tahmindir. Lütfen kontrol et.",
+    "wasteTypes": "Atık türleri (düzeltmek için dokun)",
+    "nameLabel": "Nokta adı",
+    "namePlaceholder": "örn. İskelenin arkası",
+    "defaultTitle": "Adsız nokta",
+    "location": "Konum",
+    "addressPlaceholder": "Adres veya yer ara...",
+    "useMyLocation": "Mevcut konumumu kullan",
+    "locationHint": "İğneyi yerleştirmek için haritaya dokun, adres ara veya konum tuşuna bas.",
+    "submit": "Bu noktayı bildir",
+    "retake": "Başka fotoğraf kullan",
+    "tabSpot": "Nokta bildir",
+    "tabScan": "Eşya tara"
+  },
+  "cleanup": {
+    "title": "Temizliği tamamla",
+    "subtitle": "Aynı yerin önce ve sonra fotoğrafını ekle. Yapay zeka temizliği doğrular ve atığı ayrıştırır.",
+    "before": "Önce",
+    "after": "Sonra",
+    "paste": "Yapıştır",
+    "compare": "Önce ve sonra fotoğraflarını karşılaştır",
+    "verify": "Yapay zekayla doğrula",
+    "retry": "Tekrar dene",
+    "error": "Doğrulama başarısız oldu. Lütfen tekrar dene.",
+    "result": "Temizlik sonucu",
+    "verified": "Doğrulandı %{pct}",
+    "notVerified": "Doğrulanamadı",
+    "collected": "Toplanan",
+    "recyclable": "Geri dönüştürülebilir"
+  },
+  "cityReport": {
+    "brief": "Belediye etki raporu",
+    "title": "Topluluk temizliği etkisi",
+    "summary": "Yönetici özeti",
+    "summaryText": "Doğrulanan {count} temizlikte tahminen {kg} kg atık toplandı. {volunteers} farklı gönüllü giriş yaptı.",
+    "diversion": "Tahmini geri dönüştürülebilir pay",
+    "noData": "Bu bölüm için kayıt bulunmuyor.",
+    "location": "Konum",
+    "action": "Önerilen işlem",
+    "method": "Yöntem ve sınırlamalar",
+    "methodText": "Toplam ağırlık ve malzeme hesabına yalnızca doğrulanmış temizlikler dahil edilir. Ağırlık, geri dönüşüm payı ve CO₂e tasarrufu tahminidir. CO₂e hesabında sabit malzeme katsayıları kullanılır ve yerel koşullara göre doğrulanmalıdır. Noktalar tekrar sayısı ve tahmini ağırlığa göre sıralanır. İşlem öncesinde yerel atık kurallarını kontrol edin."
+  },
+  "impact": {
+    "title": "Etkimiz",
+    "subtitle": "Yapay zeka doğrulamalı topluluk ve şehir verileri",
+    "totalKg": "Doğrulanmış toplanan atık",
+    "verifiedCount": "{count} AI doğrulamalı",
+    "goalLabel": "Topluluk hedefi",
+    "goalProgress": "{current} / {goal} kg (%{pct})",
+    "recyclable": "Geri dönüşüm payı",
+    "recycledPct": "%{pct} geri dönüşüm",
+    "co2Saved": "Önlenen CO₂e",
+    "km": "{value} km",
+    "carOffset": "Araç emisyonu eşdeğeri",
+    "cleanedSpots": "Temizlenen nokta",
+    "volunteers": "Gönüllü",
+    "pipelineTitle": "Mahalle temizlik durumu",
+    "pendingEstimate": "~{kg} kg temizlik bekliyor",
+    "weekly": "Haftalık toplama trendi (kg)",
+    "last6Weeks": "Son 6 hafta",
+    "byType": "Malzeme dağılımı",
+    "diversionSummary": "{recyclable} kg geri dönüşüm · {other} kg genel/organik",
+    "heat": "Tekrar kirlenme ısı haritası",
+    "recurrenceRate": "%{pct} tekrar kirlendi",
+    "heatHint": "Daha büyük kırmızı alanlar yoğun atık veya tekrarlayan kirliliği gösterir — belediyelerin nereye kalıcı çöp kutusu koyacağını belirlemesine yardımcı olur.",
+    "topHotspots": "Öncelikli noktalar ve önerilen aksiyonlar",
+    "topHotspotsHint": "Tekrar kirlenme sıklığı ve tahmini atık miktarına göre sıralanır",
+    "actions": {
+      "permanentBin": "Kalıcı çöp kutusu önerilir",
+      "hazardPickup": "Belediye tehlikeli atık müdahalesi",
+      "prioritySweep": "Öncelikli büyük temizlik",
+      "communitySweep": "Topluluk temizliği"
+    },
+    "times": "{count, plural, one {bir kez yeniden kirlendi} other {# kez yeniden kirlendi}}",
+    "recentCleanups": "Son doğrulanan temizlikler",
+    "measureTitle": "Ölçüm yöntemi ve belediye açık verisi",
+    "measureText": "Her temizlik önce/sonra yapay zeka fotoğraf karşılaştırmasıyla doğrulanır. Tahmini toplanan kg, geri dönüşüm oranı, önlenen CO₂e, gönüllü katılımı ve tekrar kirlenme oranı belediyeler ve STK'lar için kaydedilir.",
+    "printPdf": "Yazdır / PDF Şehir Raporu Kaydet",
+    "export": "Açık kritik nokta verisini indir (CSV)"
+  },
+  "profile": {
+    "title": "Profil",
+    "levelPoints": "Seviye {level} · {points} puan",
+    "nameLabel": "Adın",
+    "namePlaceholder": "Komşuların seni nasıl görsün?",
+    "badges": "Rozetler",
+    "settings": "Ayarlar",
+    "language": "Dil",
+    "lightMode": "Açık temaya geç",
+    "darkMode": "Koyu temaya geç",
+    "reset": "Yerel demo verisini sıfırla",
+    "resetConfirm": "Sadece bu tarayıcıdaki yerel veriler sıfırlanacak (ortak veritabanı etkilenmez). Devam edilsin mi?",
+    "resetDone": "Yerel veri sıfırlandı",
+    "leaderboard": "En aktif gönüllüler",
+    "pts": "{points} puan",
+    "syncLive": "Canlı bulut senkronu",
+    "syncLocal": "Yerel demo modu"
+  },
+  "picker": {
+    "title": "Fotoğraf ekle",
+    "camera": "Kamerayla çek",
+    "gallery": "Galeriden seç",
+    "paste": "Panodan yapıştır (Ctrl+V / Win+V)",
+    "pasteDenied": "Tarayıcı pano iznini engelledi — doğrudan Ctrl+V veya Win+V ile yapıştırabilirsin.",
+    "pasteEmpty": "Panoda görsel bulunamadı. Önce bir fotoğraf kopyala veya Ctrl+V / Win+V kullan.",
+    "dropHint": "Görsel sürükleyip bırakabilir veya Ctrl+V / Win+V yapabilirsin",
+    "cancel": "İptal"
+  },
+  "badges": {
+    "firstReport": {
+      "title": "Gözcü",
+      "desc": "İlk atık noktanı bildir"
+    },
+    "organizer": {
+      "title": "Organizatör",
+      "desc": "Bir temizlik etkinliği oluştur"
+    },
+    "volunteer": {
+      "title": "Gönüllü",
+      "desc": "Bir temizlikte giriş yap"
+    },
+    "heavyLifter": {
+      "title": "Ağır sıklet",
+      "desc": "20 kg atık toplamaya yardım et"
+    },
+    "sorter": {
+      "title": "Ayrıştırma ustası",
+      "desc": "Geri dönüştürülebilir payı %70'in üstünde bir temizliğe katıl"
+    }
+  },
+  "welcome": {
+    "title": "{name} uygulamasına hoş geldin",
+    "subtitle": "Mahalleni yapay zeka doğrulamasıyla birlikte temizle.",
+    "start": "Keşfetmeye başla",
+    "next": "İleri",
+    "back": "Geri",
+    "skip": "Atla",
+    "slides": {
+      "introNote": "Atık noktalarını bildir, mahalle temizlikleri düzenle, önce/sonra fotoğraflarıyla doğrula ve belediyeler ile çevre STK'ları için açık veri raporu üret.",
+      "pinsTitle": "Harita ikonları ne anlama geliyor?",
+      "pinsSubtitle": "Detayları görmek veya katılmak için herhangi bir ikona dokun.",
+      "pinOpenTitle": "Kırmızı · Temizlik gerekli",
+      "pinOpenText": "Bildirilmiş atık noktası, temizlik düzenlenmesini bekliyor.",
+      "pinScheduledTitle": "Turuncu · Temizlik planlandı",
+      "pinScheduledText": "Bu nokta için planlı bir etkinlik var. Katılmak için dokun!",
+      "pinCleanedTitle": "Yeşil tik · Temizlendi",
+      "pinCleanedText": "Önce ve sonra fotoğraflarıyla yapay zeka tarafından doğrulandı.",
+      "cameraTitle": "Kamera tuşunda iki araç",
+      "cameraSubtitle": "Ana ekrandaki yeşil kamera tuşundan iki araca ulaşabilirsin.",
+      "modeReportTitle": "Atık noktası bildir",
+      "modeReportText": "Sokaktaki çöpü çek; yapay zeka atık türünü, yoğunluğunu ve tahmini miktarını çıkarıp haritaya eklesin.",
+      "modeScanTitle": "Günlük Geri Dönüşüm Yardımcısı",
+      "modeScanText": "Temizlik günleri dışında da evdeki şişe, kutu veya ambalajı okutup doğru kutuyu anında öğren.",
+      "impactTitle": "Doğrulanmış etki ve ödüller",
+      "impactSubtitle": "Her katkı puan kazandırır ve belediyeler için somut veriye dönüşür.",
+      "impactStep1": "Bildirdikçe ve temizledikçe puan kazan, rozetleri aç ve topluluk sıralamasında yüksel.",
+      "impactStep2": "Önce ve sonra fotoğrafı yükle — yapay zeka temizliği doğrulayıp tahmini miktar ve geri dönüşüm oranını hesaplasın.",
+      "impactStep3": "Önlenen CO₂'yi takip et, belediyeler ve STK'lar için tek tıkla CSV/PDF kritik nokta raporu indir."
+    }
+  },
+  "toast": {
+    "reported": "Nokta bildirildi! +{points} puan",
+    "eventCreated": "Etkinlik oluşturuldu! +{points} puan",
+    "joined": "Temizliğe katıldın! +{points} puan",
+    "checkedIn": "Giriş yapıldı! +{points} puan",
+    "cleaned": "Temizlik doğrulandı! +{points} puan",
+    "calendarAdded": "Takvim dosyası (.ics) indirildi"
+  },
+  "desktop": {
+    "badge": "AI Doğrulamalı Topluluk Temizliği",
+    "tryPhone": "Telefondan dene",
+    "tryPhoneHint": "Kamera ve GPS ile mobil web uygulamasını açmak için okut.",
+    "qrAlt": "Mobilde açmak için QR kod"
+  },
+  "admin": {
+    "title": "Yönetici araçları",
+    "subtitle": "Gizli bakım paneli",
+    "spots": "Nokta",
+    "events": "Etkinlik",
+    "cleanups": "Temizlik",
+    "dangerTitle": "Ortak veritabanını sıfırla",
+    "dangerText": "Sonradan eklenen tüm noktaları, etkinlikleri, notları, temizlikleri ve yüklenen fotoğrafları Supabase'ten siler; temiz demo noktalarına döner.",
+    "resetButton": "Veritabanını demo durumuna sıfırla",
+    "resetConfirm": "Ortak demo sıfırlansın mı? Yalnızca dokuz San Francisco örneği korunur. Sonradan eklenen tüm noktalar, etkinlikler, notlar ve yüklenen fotoğraflar silinir. Hesaplar korunur.",
+    "resetDone": "Ortak veritabanı temizce sıfırlandı",
+    "resetFailed": "Sıfırlama tamamlanamadı. Lütfen tekrar deneyin.",
+    "keepAccountsNote": "Kullanıcı profilleri, isimler ve liderlik tablosu puanları korunur."
+  },
+  "scan": {
+    "title": "Geri dönüşür mü?",
+    "subtitle": "Tek bir eşyayı tara, hızlı cevap al",
+    "button": "Eşya tara",
+    "hint": "Kamerayı bir şişeye, ambalaja, kutuya veya tek bir eşyaya tut.",
+    "analyzing": "Eşya kontrol ediliyor...",
+    "notItem": "Bir eşya tanıyamadık. Daha yakından bir fotoğraf dene.",
+    "recyclable": "Geri dönüştürülebilir",
+    "notRecyclable": "Geri dönüştürülemez",
+    "again": "Başka eşya tara"
+  }
+}

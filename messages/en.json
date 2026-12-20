@@ -1,0 +1,379 @@
+{
+  "app": {
+    "tagline": "Clean up together",
+    "description": "Report waste hotspots, organize community cleanups, and measure real impact with AI.",
+    "footer": "{name} · Built for Arbiter Hacks V1"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "map": "Map",
+    "events": "Events",
+    "report": "Report",
+    "impact": "Impact",
+    "profile": "Profile"
+  },
+  "common": {
+    "back": "Back",
+    "backToMap": "Back to map",
+    "guest": "Volunteer",
+    "you": "You"
+  },
+  "units": {
+    "kg": "{value, number} kg"
+  },
+  "waste": {
+    "plastic": "Plastic",
+    "glass": "Glass",
+    "paper": "Paper",
+    "metal": "Metal",
+    "organic": "Organic",
+    "hazardous": "Hazardous",
+    "textile": "Textile",
+    "mixed": "Mixed"
+  },
+  "status": {
+    "open": "Needs cleanup",
+    "scheduled": "Cleanup planned",
+    "cleaned": "Cleaned"
+  },
+  "severity": {
+    "low": "Light",
+    "medium": "Moderate",
+    "high": "Heavy"
+  },
+  "map": {
+    "summary": "{open} of {total} spots need help",
+    "searchPlaceholder": "Search spots or any city...",
+    "clearSearch": "Clear search",
+    "guide": "Map guide and legend",
+    "noResults": "No matching spots",
+    "filterAll": "All",
+    "locate": "Show my location",
+    "myLocation": "My location",
+    "viewSpot": "View spot"
+  },
+  "spot": {
+    "notFound": "We could not find this spot",
+    "reportedBy": "Reported by {name} {when}",
+    "estWeight": "Estimated weight",
+    "severity": "Severity",
+    "recurrenceNote": "{count, plural, one {This spot got dirty again once after a cleanup.} other {This spot got dirty again # times after cleanups.}}",
+    "events": "Cleanup events",
+    "noEvents": "No events yet. Be the first to organize one!",
+    "organize": "Organize a cleanup",
+    "dirtyAgain": "It is dirty again",
+    "reopenTitle": "Verify with a photo",
+    "reopenHint": "Upload or paste a current photo of the litter. AI verifies it before reopening the spot.",
+    "reopenVerified": "Verified & reopened! +{points} pts",
+    "cancel": "Cancel",
+    "openInMaps": "Open in Google Maps"
+  },
+  "disposal": {
+    "title": "Where does it go?",
+    "bin": {
+      "blue": "Blue bin",
+      "green": "Green bin",
+      "yellow": "Yellow bin",
+      "gray": "Gray bin",
+      "brown": "General or compost",
+      "red": "Hazardous drop-off"
+    }
+  },
+  "events": {
+    "title": "Cleanup events",
+    "subtitle": "Join neighbors and clean together",
+    "tab": {
+      "upcoming": "Upcoming",
+      "done": "Completed"
+    },
+    "empty": "Nothing here yet",
+    "emptyHint": "Pick a spot on the map and organize a cleanup.",
+    "joined": "Joined",
+    "happeningNow": "Happening now",
+    "going": "{count} of {max} going",
+    "notFound": "We could not find this event",
+    "organizedBy": "Organized by {name}",
+    "viewSpot": "View spot details",
+    "bring": "What to bring",
+    "participants": "Volunteers",
+    "full": "Event is full",
+    "join": "Join this cleanup",
+    "leave": "Leave event",
+    "checkedIn": "Checked in",
+    "checkedInCount": "{count, plural, one {# volunteer checked in} other {# volunteers checked in}}",
+    "noOpenSpots": "No spots need a cleanup right now",
+    "checkin": {
+      "button": "I am here, check in",
+      "done": "You are checked in. Time to clean!",
+      "noGps": "We could not get your location. Please allow location access.",
+      "tooFar": "You are {distance} m away. Get within {radius} m of the spot to check in.",
+      "outsideWindow": "Check-in is only open from 1 hour before to 1 hour after the event start time.",
+      "windowHint": "Check-in opens 1 hour before start (or use demo check-in below).",
+      "demo": "Use demo check-in (skip GPS & time)"
+    },
+    "edit": {
+      "button": "Edit event",
+      "title": "Edit event details",
+      "save": "Save changes",
+      "saved": "Event updated and volunteers notified",
+      "cancelEvent": "Cancel event",
+      "cancelConfirm": "Cancel this cleanup event? The spot will reopen on the map.",
+      "cancelled": "Event cancelled",
+      "notifyHint": "Any changes will be posted automatically in volunteer notes.",
+      "changeNotice": "Updated event details: {fields}."
+    },
+    "new": {
+      "title": "Organize a cleanup",
+      "subtitle": "Pick a spot, a time, and invite people",
+      "spot": "Spot",
+      "chooseSpot": "Choose a spot",
+      "when": "Date and time",
+      "description": "Description",
+      "descriptionPlaceholder": "Meeting point, tips, anything volunteers should know",
+      "items": "What to bring",
+      "itemsHint": "Suggested from the waste found at this spot",
+      "max": "Max volunteers",
+      "submit": "Create event"
+    },
+    "create": "New event",
+    "share": "Share",
+    "addToCalendar": "Add to calendar",
+    "linkCopied": "Link copied",
+    "shareText": "Join our cleanup at {title} on {when}!",
+    "qrTitle": "Event QR code",
+    "qrHint": "Scan with a phone camera to open and join this cleanup.",
+    "qrClose": "Close",
+    "chat": {
+      "title": "Volunteer notes",
+      "empty": "No notes yet. Share what you are bringing or where to meet!",
+      "placeholder": "e.g. Bringing 20 trash bags...",
+      "send": "Send note"
+    }
+  },
+  "items": {
+    "gloves": "Gloves",
+    "bags": "Trash bags",
+    "grabber": "Litter grabber",
+    "sorting_bins": "Sorting bins",
+    "broom": "Broom & dustpan",
+    "rake": "Rake",
+    "wheelbarrow": "Wheelbarrow",
+    "water": "Drinking water",
+    "sanitizer": "Hand sanitizer",
+    "first_aid": "First aid kit",
+    "vest": "Hi-vis vest",
+    "sunscreen": "Sunscreen & hat"
+  },
+  "report": {
+    "title": "Report waste",
+    "subtitle": "Snap a photo and let AI do the analysis",
+    "takePhoto": "Take or choose a photo",
+    "takePhotoHint": "Show the waste clearly. We will detect the type, amount, and how to dispose of it.",
+    "pastePhoto": "Paste photo from clipboard (Ctrl+V)",
+    "pasteEmpty": "No image found in clipboard. Copy an image first or press Ctrl+V.",
+    "notWaste": "We could not see any waste in this photo. Try another one.",
+    "aiQuota": "AI quota is full right now and cannot respond. Please try again in a minute.",
+    "aiUnavailable": "AI cannot respond right now. Please try again shortly.",
+    "analyzeFailed": "Analysis failed. Please try again.",
+    "analyzing": "Analyzing the photo...",
+    "aiResult": "AI analysis",
+    "fallbackNote": "AI is unavailable right now, so these values are rough estimates. Please review them.",
+    "wasteTypes": "Waste types (tap to fix)",
+    "nameLabel": "Spot name",
+    "namePlaceholder": "e.g. Behind the pier",
+    "defaultTitle": "Unnamed spot",
+    "location": "Location",
+    "addressPlaceholder": "Search address or place...",
+    "useMyLocation": "Use my current location",
+    "locationHint": "Tap the map, search an address, or use GPS to place the pin.",
+    "submit": "Report this spot",
+    "retake": "Use a different photo",
+    "tabSpot": "Report spot",
+    "tabScan": "Scan item"
+  },
+  "cleanup": {
+    "title": "Finish the cleanup",
+    "subtitle": "Add a before and an after photo of the same place. AI verifies the cleanup and sorts the waste.",
+    "before": "Before",
+    "after": "After",
+    "paste": "Paste",
+    "compare": "Compare before and after photos",
+    "verify": "Verify with AI",
+    "retry": "Try again",
+    "error": "Verification failed. Please try again.",
+    "result": "Cleanup result",
+    "verified": "Verified {pct}%",
+    "notVerified": "Not verified",
+    "collected": "Collected",
+    "recyclable": "Recyclable"
+  },
+  "cityReport": {
+    "brief": "Municipal impact report",
+    "title": "Community cleanup impact",
+    "summary": "Executive summary",
+    "summaryText": "Across {count} verified cleanups, volunteers removed an estimated {kg} kg of waste. {volunteers} unique volunteers checked in.",
+    "diversion": "Estimated recyclable share",
+    "noData": "No recorded data for this section.",
+    "location": "Location",
+    "action": "Suggested action",
+    "method": "Methodology and limitations",
+    "methodText": "Only verified cleanups contribute to collected weight and material totals. Weight, recyclable share and CO₂e savings are estimates. CO₂e uses fixed material factors and should be validated for local conditions. Hotspots are ranked by recurrence and estimated weight. Check local disposal guidance before acting."
+  },
+  "impact": {
+    "title": "Our impact",
+    "subtitle": "AI-verified community waste metrics & city data",
+    "totalKg": "Verified waste removed",
+    "verifiedCount": "{count} AI-verified",
+    "goalLabel": "Community milestone",
+    "goalProgress": "{current} / {goal} kg ({pct}%)",
+    "recyclable": "Recyclable share",
+    "recycledPct": "{pct}% recycled",
+    "co2Saved": "CO₂e avoided",
+    "km": "{value} km",
+    "carOffset": "Car driving offset",
+    "cleanedSpots": "Spots cleaned",
+    "volunteers": "Volunteers",
+    "pipelineTitle": "Neighborhood cleanup status",
+    "pendingEstimate": "~{kg} kg awaiting cleanup",
+    "weekly": "Weekly collection trend (kg)",
+    "last6Weeks": "Last 6 weeks",
+    "byType": "Material breakdown",
+    "diversionSummary": "{recyclable} kg recycled · {other} kg general/organic",
+    "heat": "Repeat-pollution heat map",
+    "recurrenceRate": "{pct}% recurred",
+    "heatHint": "Larger red zones show heavy waste or repeat dumping — helping municipalities decide where permanent bins or enforcement are needed.",
+    "topHotspots": "Priority hotspots & recommended actions",
+    "topHotspotsHint": "Ranked by repeat pollution and estimated waste volume",
+    "actions": {
+      "permanentBin": "Install permanent bin",
+      "hazardPickup": "Municipal hazard pickup",
+      "prioritySweep": "Priority large sweep",
+      "communitySweep": "Community sweep"
+    },
+    "times": "{count, plural, one {dirty again once} other {dirty again # times}}",
+    "recentCleanups": "Recent verified cleanups",
+    "measureTitle": "Methodology & municipal open data",
+    "measureText": "Every cleanup is verified with before/after AI photo analysis. We track estimated kg removed, recycling diversion share, CO₂e avoided, volunteer check-ins, and repeat-dumping rates for municipalities and NGOs.",
+    "printPdf": "Print / Save PDF city report",
+    "export": "Export open hotspot dataset (CSV)"
+  },
+  "profile": {
+    "title": "Profile",
+    "levelPoints": "Level {level} · {points} pts",
+    "nameLabel": "Your name",
+    "namePlaceholder": "How should neighbors see you?",
+    "badges": "Badges",
+    "settings": "Settings",
+    "language": "Language",
+    "lightMode": "Switch to light mode",
+    "darkMode": "Switch to dark mode",
+    "reset": "Reset local demo data",
+    "resetConfirm": "This resets only your local browser data to the demo state. Continue?",
+    "resetDone": "Local data reset",
+    "leaderboard": "Top volunteers",
+    "pts": "{points} pts",
+    "syncLive": "Live cloud sync",
+    "syncLocal": "Local demo mode"
+  },
+  "picker": {
+    "title": "Add photo",
+    "camera": "Take photo with camera",
+    "gallery": "Choose from gallery",
+    "paste": "Paste from clipboard (Ctrl+V / Win+V)",
+    "pasteDenied": "Browser blocked clipboard access — press Ctrl+V or Win+V directly to paste.",
+    "pasteEmpty": "No image in clipboard. Copy an image first or use Ctrl+V / Win+V.",
+    "dropHint": "You can also drag & drop an image or press Ctrl+V / Win+V",
+    "cancel": "Cancel"
+  },
+  "badges": {
+    "firstReport": {
+      "title": "Scout",
+      "desc": "Report your first waste spot"
+    },
+    "organizer": {
+      "title": "Organizer",
+      "desc": "Create a cleanup event"
+    },
+    "volunteer": {
+      "title": "Volunteer",
+      "desc": "Check in at a cleanup"
+    },
+    "heavyLifter": {
+      "title": "Heavy lifter",
+      "desc": "Help collect 20 kg of waste"
+    },
+    "sorter": {
+      "title": "Sorting pro",
+      "desc": "Join a cleanup with over 70% recyclable waste"
+    }
+  },
+  "welcome": {
+    "title": "Welcome to {name}",
+    "subtitle": "Clean up your neighborhood together, verified by AI.",
+    "start": "Start exploring",
+    "next": "Next",
+    "back": "Back",
+    "skip": "Skip",
+    "slides": {
+      "introNote": "Report waste hotspots, organize local cleanups, verify results with before/after photos, and export open hotspot data for municipalities and environmental NGOs.",
+      "pinsTitle": "What the map pins mean",
+      "pinsSubtitle": "Tap any pin on the map to view details or join a cleanup.",
+      "pinOpenTitle": "Red · Needs cleanup",
+      "pinOpenText": "Reported waste spot waiting for someone to organize a cleanup.",
+      "pinScheduledTitle": "Orange · Cleanup planned",
+      "pinScheduledText": "A community event is scheduled here. Tap to join!",
+      "pinCleanedTitle": "Green check · Cleaned",
+      "pinCleanedText": "Verified clean with before & after AI photo comparison.",
+      "cameraTitle": "Two tools in the camera button",
+      "cameraSubtitle": "Use the green camera button on the home bar anytime.",
+      "modeReportTitle": "Report a waste spot",
+      "modeReportText": "Snap litter on the street. AI detects waste types, severity & estimated volume, and pins it on the map.",
+      "modeScanTitle": "Daily Recycle Helper",
+      "modeScanText": "Between cleanups, scan any bottle, box, or wrapper at home to know the right bin immediately.",
+      "impactTitle": "Verified impact & rewards",
+      "impactSubtitle": "Every cleanup earns recognition and generates city-ready data.",
+      "impactStep1": "Earn points, unlock badges, and climb your neighborhood leaderboard as you report & clean.",
+      "impactStep2": "Upload before & after photos — AI verifies the cleanup and estimates collected waste & recyclable share.",
+      "impactStep3": "Track estimated kg removed, CO₂ avoided, and export CSV/PDF hotspot reports for municipalities & NGOs."
+    }
+  },
+  "toast": {
+    "reported": "Spot reported! +{points} pts",
+    "eventCreated": "Cleanup event created! +{points} pts",
+    "joined": "You joined the cleanup! +{points} pts",
+    "checkedIn": "Checked in! +{points} pts",
+    "cleaned": "Cleanup verified! +{points} pts",
+    "calendarAdded": "Calendar file (.ics) downloaded"
+  },
+  "desktop": {
+    "badge": "AI-Verified Community Cleanups",
+    "tryPhone": "Try on your phone",
+    "tryPhoneHint": "Scan to open the mobile web app with camera & GPS.",
+    "qrAlt": "QR code to open on mobile"
+  },
+  "admin": {
+    "title": "Admin tools",
+    "subtitle": "Unlisted maintenance panel",
+    "spots": "Spots",
+    "events": "Events",
+    "cleanups": "Cleanups",
+    "dangerTitle": "Reset shared database",
+    "dangerText": "Deletes all user-added spots, events, volunteer notes, cleanups, and uploaded photos in Supabase, restoring the clean default demo spots.",
+    "resetButton": "Reset database to demo state",
+    "resetConfirm": "Reset the shared demo? Only the nine San Francisco examples are kept. All added spots, events, notes, and uploaded photos are deleted. User accounts are kept.",
+    "resetDone": "Shared database reset cleanly",
+    "resetFailed": "Reset could not be completed. Please try again.",
+    "keepAccountsNote": "User profiles, names, and leaderboard points are kept intact."
+  },
+  "scan": {
+    "title": "Can I recycle it?",
+    "subtitle": "Scan one item and get a quick answer",
+    "button": "Scan an item",
+    "hint": "Point the camera at a bottle, wrapper, box or any single item.",
+    "analyzing": "Checking the item...",
+    "notItem": "We could not recognize an item. Try a closer photo.",
+    "recyclable": "Recyclable",
+    "notRecyclable": "Not recyclable",
+    "again": "Scan another item"
+  }
+}
